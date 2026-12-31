@@ -2,7 +2,11 @@
 
 [Download localization_v2.zip](localization_v2.zip?raw=true) · [Download just the MNI152 coordinates](elec_coords_full_mni.csv?raw=true)
 
-Extract the archive in a **new** dataset directory. It creates the same `localization/` layout as the earlier download. Keep the earlier archive for reproducing published analyses. Record which version you used and regenerate cached features that depend on changed coordinates or regions.
+You can browse the [cortical coordinates](elec_coords_full.csv), [MNI152 coordinates](elec_coords_full_mni.csv) and each participant’s region labels below. These files match the archive byte for byte.
+
+[sub_1](sub_1/depth-wm.csv) · [sub_2](sub_2/depth-wm.csv) · [sub_3](sub_3/depth-wm.csv) · [sub_4](sub_4/depth-wm.csv) · [sub_5](sub_5/depth-wm.csv) · [sub_6](sub_6/depth-wm.csv) · [sub_7](sub_7/depth-wm.csv) · [sub_8](sub_8/depth-wm.csv) · [sub_9](sub_9/depth-wm.csv) · [sub_10](sub_10/depth-wm.csv)
+
+To use the full dataset layout, extract the archive in a **new** dataset directory. It creates the same `localization/` layout as the earlier download. Keep the earlier archive for reproducing published analyses. Record which version you used and regenerate cached features that depend on changed coordinates or regions.
 
 | File in the archive | Rows | Use |
 |---|---:|---|

@@ -6,6 +6,8 @@ from naturalistic language stimuli](https://arxiv.org/pdf/2411.08343)
 ## Data
 Download data from https://braintreebank.dev/
 
+For corrected region labels, cortical projections and MNI152 coordinates, see the [localization update](localization/README.md). Keep the original files for reproducing earlier analyses.
+
 The file organization should be:
 ```
 braintreebank_data
